@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore PCs - PCs Gamers e Escritório</title>
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="logo">TechStore <span>PCs</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Página Inicial</a>
+        <a href="carrinho.html" class="nav-link">
+          Carrinho <span id="cartCount" class="cart-badge">0</span>
+        </a>
+        <a href="avaliacoes.html" class="nav-link">Avaliações</a>
+        <a href="#" id="btnSair" class="nav-link nav-link-sair">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Monte sua máquina dos sonhos</h1>
+      <p>PCs gamers e de escritório com hardware selecionado, montagem profissional e garantia.</p>
+      <a href="#produtos" class="btn btn-hero">Ver produtos</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2 id="produtos" class="section-title">Nossos Computadores</h2>
+    <div id="listaProdutos" class="grid-produtos"></div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 TechStore PCs - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>

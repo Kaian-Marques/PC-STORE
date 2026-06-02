@@ -1,0 +1,111 @@
+/* Avaliações - TechStore PCs */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --azul-marinho: #0a1a3a;
+  --azul-marinho-dark: #050d24;
+  --azul-acento: #1e3a8a;
+  --azul-claro: #60a5fa;
+  --preto: #0a0a0a;
+  --branco: #ffffff;
+  --cinza: #cbd5e1;
+  --estrela: #fbbf24;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: var(--preto);
+  color: var(--branco);
+  min-height: 100vh;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1.25rem; }
+
+.topbar { background: var(--azul-marinho-dark); border-bottom: 1px solid rgba(255,255,255,0.08); position: sticky; top: 0; z-index: 100; }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; padding: 1rem 1.25rem; flex-wrap: wrap; gap: 1rem; }
+.logo { font-size: 1.4rem; font-weight: 700; color: var(--branco); text-decoration: none; letter-spacing: 1px; }
+.logo span { color: var(--azul-claro); }
+.nav { display: flex; gap: 1.25rem; flex-wrap: wrap; align-items: center; }
+.nav-link { color: var(--cinza); text-decoration: none; font-size: 0.95rem; padding: 0.4rem 0.2rem; transition: color 0.2s; position: relative; }
+.nav-link:hover, .nav-link.active { color: var(--branco); }
+.nav-link.active::after { content: ''; position: absolute; bottom: -4px; left: 0; right: 0; height: 2px; background: var(--azul-claro); }
+.nav-link-sair { color: #f87171; }
+.cart-badge { background: var(--azul-claro); color: var(--preto); padding: 0.1rem 0.5rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; }
+
+.page-title { margin: 2rem 0 0.5rem; font-size: 1.8rem; text-align: center; }
+.page-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--azul-claro); margin: 0.75rem auto 0; border-radius: 2px; }
+.page-sub { text-align: center; color: var(--cinza); margin-bottom: 2rem; }
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+.filtros label { color: var(--cinza); }
+.filtros select {
+  background: var(--azul-marinho-dark);
+  color: var(--branco);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.avaliacoes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.produto-bloco {
+  background: linear-gradient(180deg, #111827, var(--azul-marinho-dark));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+.produto-bloco h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.25rem;
+  color: var(--azul-claro);
+}
+.produto-media {
+  color: var(--cinza);
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+.avaliacoes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.avaliacao {
+  background: var(--preto);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 10px;
+  padding: 1rem;
+  transition: border-color 0.2s, transform 0.15s;
+}
+.avaliacao:hover {
+  border-color: var(--azul-claro);
+  transform: translateY(-2px);
+}
+
+.estrelas { color: var(--estrela); font-size: 1.05rem; letter-spacing: 2px; margin-bottom: 0.5rem; }
+.estrelas .vazia { color: rgba(255,255,255,0.18); }
+.comentario { color: var(--branco); font-style: italic; margin-bottom: 0.75rem; line-height: 1.4; }
+.autor { color: var(--cinza); font-size: 0.85rem; }
+.autor::before { content: '— '; }
+
+.footer { background: var(--azul-marinho-dark); padding: 1.5rem 0; text-align: center; color: var(--cinza); font-size: 0.85rem; margin-top: 2rem; }
+
+@media (max-width: 560px) {
+  .topbar-inner { justify-content: center; }
+  .nav { justify-content: center; width: 100%; }
+}

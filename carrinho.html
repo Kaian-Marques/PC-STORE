@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrinho - TechStore PCs</title>
+  <link rel="stylesheet" href="css/carrinho.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="logo">TechStore <span>PCs</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Página Inicial</a>
+        <a href="carrinho.html" class="nav-link active">
+          Carrinho <span id="cartCount" class="cart-badge">0</span>
+        </a>
+        <a href="avaliacoes.html" class="nav-link">Avaliações</a>
+        <a href="#" id="btnSair" class="nav-link nav-link-sair">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Meu Carrinho</h1>
+
+    <div class="cart-layout">
+      <section id="listaCarrinho" class="cart-items"></section>
+
+      <aside class="cart-summary">
+        <h2>Resumo do Pedido</h2>
+        <div class="summary-row">
+          <span>Quantidade de itens:</span>
+          <strong id="totalItens">0</strong>
+        </div>
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <strong id="subtotal">R$ 0,00</strong>
+        </div>
+        <div class="summary-divider"></div>
+        <div class="summary-row summary-total">
+          <span>Total:</span>
+          <strong id="total">R$ 0,00</strong>
+        </div>
+        <button id="btnFinalizar" class="btn btn-primary">Finalizar Compra</button>
+        <a href="index.html" class="btn btn-secondary">Voltar à Página Inicial</a>
+      </aside>
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 TechStore PCs - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/carrinho.js"></script>
+</body>
+</html>

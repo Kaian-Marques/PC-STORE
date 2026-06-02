@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avaliações - TechStore PCs</title>
+  <link rel="stylesheet" href="css/avaliacoes.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="logo">TechStore <span>PCs</span></a>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Página Inicial</a>
+        <a href="carrinho.html" class="nav-link">
+          Carrinho <span id="cartCount" class="cart-badge">0</span>
+        </a>
+        <a href="avaliacoes.html" class="nav-link active">Avaliações</a>
+        <a href="#" id="btnSair" class="nav-link nav-link-sair">Sair</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Avaliações dos Clientes</h1>
+    <p class="page-sub">Veja o que os nossos clientes têm a dizer sobre cada modelo.</p>
+
+    <div class="filtros">
+      <label for="filtroProduto">Filtrar por produto:</label>
+      <select id="filtroProduto">
+        <option value="todos">Todos os produtos</option>
+        <option value="1">PC Starter</option>
+        <option value="2">PC Mediano</option>
+        <option value="3">PC Office</option>
+        <option value="4">PC High End</option>
+      </select>
+    </div>
+
+    <div id="listaAvaliacoes" class="avaliacoes-container"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 TechStore PCs - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script src="js/avaliacoes.js"></script>
+</body>
+</html>
